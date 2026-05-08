@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ServiceBloc — Premium websites, marketing systems, and lead-gen infrastructure built exclusively for service contractors." />
+  <title>ServiceBloc — Marketing Systems Built For Contractors</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Anton&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ░░ ANNOUNCEMENT BAR ░░ -->
+  <div class="announce">
+    <span class="dot"></span>
+    Now booking 7 spots for May 2026 — <a href="#pricing">view live pricing →</a>
+  </div>
+
+  <!-- ░░ HEADER / MEGA MENU ░░ -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark">▰</span>
+        <span class="logo-text">SERVICE<span class="accent">BLOC</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <div class="nav-item has-mega" data-mega="services">
+          <button class="nav-trigger">Services <svg viewBox="0 0 12 8" class="caret"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button>
+        </div>
+        <div class="nav-item has-mega" data-mega="industries">
+          <button class="nav-trigger">Industries <svg viewBox="0 0 12 8" class="caret"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button>
+        </div>
+        <div class="nav-item has-mega" data-mega="pricing-mega">
+          <button class="nav-trigger">Pricing <svg viewBox="0 0 12 8" class="caret"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button>
+        </div>
+        <div class="nav-item"><a href="#guarantees" class="nav-trigger">Guarantees</a></div>
+        <div class="nav-item"><a href="#testimonials" class="nav-trigger">Results</a></div>
+        <div class="nav-item has-mega" data-mega="company">
+          <button class="nav-trigger">Company <svg viewBox="0 0 12 8" class="caret"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button>
+        </div>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="#" class="ghost">Log In</a>
+        <a href="#pricing" class="btn-primary">Book A Call <span>→</span></a>
+      </div>
+
+      <button class="hamburger" aria-label="Open menu" id="hamburger">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- MEGA PANELS -->
+    <div class="mega" id="mega-services">
+      <div class="mega-grid">
+        <div class="mega-col">
+          <div class="mega-label">Lead Generation</div>
+          <a class="mega-link"><b>Premium Website</b><span>Lightning-fast, converting site in 7 days</span></a>
+          <a class="mega-link"><b>Local SEO Engine</b><span>Rank in your service area, page-1</span></a>
+          <a class="mega-link"><b>Google Ads Pilot</b><span>Done-for-you paid traffic that pays</span></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-label">Customer Systems</div>
+          <a class="mega-link"><b>5-Star Review Funnel</b><span>Auto-pump 5★ Google reviews</span></a>
+          <a class="mega-link"><b>Missed-Call Text Back</b><span>Never lose a lead to voicemail</span></a>
+          <a class="mega-link"><b>Automated Lead Follow-Up</b><span>Speed-to-lead under 60 seconds</span></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-label">Operations</div>
+          <a class="mega-link"><b>All-In-One Inbox</b><span>Email · SMS · DM · Web in one</span></a>
+          <a class="mega-link"><b>Business Phone</b><span>Separate work from personal</span></a>
+          <a class="mega-link"><b>One-Click Campaigns</b><span>Hit your DB in two clicks</span></a>
+        </div>
+        <div class="mega-promo">
+          <div class="promo-tag">FEATURED</div>
+          <h4>Bloc OS™</h4>
+          <p>The single operating system every contractor needs. Site, CRM, reviews, ads, phone — one login.</p>
+          <a href="#pricing" class="promo-cta">See it live →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="mega" id="mega-industries">
+      <div class="mega-grid industries-mega">
+        <a class="ind-pill">🏠 Roofing</a>
+        <a class="ind-pill">❄️ HVAC</a>
+        <a class="ind-pill">🔧 Plumbing</a>
+        <a class="ind-pill">🚛 Junk Removal</a>
+        <a class="ind-pill">🐜 Pest Control</a>
+        <a class="ind-pill">🌿 Landscaping</a>
+        <a class="ind-pill">🧱 Concrete &amp; Paving</a>
+        <a class="ind-pill">🎨 Painting</a>
+        <a class="ind-pill">⚡ Electrical</a>
+        <a class="ind-pill">🧽 Home Cleaning</a>
+        <a class="ind-pill">💦 Pressure Washing</a>
+        <a class="ind-pill">🌳 Tree Service</a>
+        <a class="ind-pill">🏗️ Fencing</a>
+        <a class="ind-pill">🚪 Garage Doors</a>
+        <a class="ind-pill">🏊 Pool Service</a>
+        <a class="ind-pill">📦 Moving Services</a>
+      </div>
+    </div>
+
+    <div class="mega mega-pricing" id="mega-pricing-mega">
+      <div class="mega-grid pricing-mega-grid">
+        <div class="pricing-mini">
+          <div class="pm-tag">STARTER</div>
+          <div class="pm-price"><span>$</span>297<small>/mo</small></div>
+          <ul>
+            <li>Premium 5-page site</li>
+            <li>Review funnel</li>
+            <li>Missed-call text back</li>
+          </ul>
+        </div>
+        <div class="pricing-mini featured">
+          <div class="pm-tag glow">MOST POPULAR</div>
+          <div class="pm-price"><span>$</span>597<small>/mo</small></div>
+          <ul>
+            <li>Everything in Starter</li>
+            <li>Local SEO + GBP</li>
+            <li>Auto follow-up + CRM</li>
+          </ul>
+        </div>
+        <div class="pricing-mini">
+          <div class="pm-tag">DOMINATE</div>
+          <div class="pm-price"><span>$</span>1,497<small>/mo</small></div>
+          <ul>
+            <li>Everything in Pro</li>
+            <li>Google Ads management</li>
+            <li>Dedicated growth lead</li>
+          </ul>
+        </div>
+        <div class="mega-promo dark">
+          <div class="promo-tag">NO CONTRACTS</div>
+          <h4>Try Bloc for 30 days</h4>
+          <p>Don't love the leads? Walk away. Keep the website.</p>
+          <a href="#pricing" class="promo-cta">Compare plans →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="mega" id="mega-company">
+      <div class="mega-grid">
+        <div class="mega-col">
+          <div class="mega-label">About</div>
+          <a class="mega-link"><b>Our Story</b><span>Built by contractors, for contractors</span></a>
+          <a class="mega-link"><b>Careers</b><span>We're hiring growth obsessives</span></a>
+          <a class="mega-link"><b>Press &amp; Media</b><span>Logos, founders, the receipts</span></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-label">Resources</div>
+          <a class="mega-link"><b>The Bloc Blog</b><span>Real marketing for real trades</span></a>
+          <a class="mega-link"><b>Case Studies</b><span>$0 → $1M+ contractor stories</span></a>
+          <a class="mega-link"><b>Free Lead-Cost Calculator</b><span>Know your true CPA in 60s</span></a>
+        </div>
+        <div class="mega-promo">
+          <div class="promo-tag">NEW</div>
+          <h4>Contractor's Playbook</h4>
+          <p>The 27-page PDF that's added $11M+ in tracked revenue across our clients.</p>
+          <a class="promo-cta">Download free →</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ░░ HERO ░░ -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+    </div>
+
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          THE #1 GROWTH SYSTEM FOR SERVICE CONTRACTORS
+        </div>
+
+        <h1 class="hero-title">
+          More <span class="word-fade">Leads</span><br/>
+          Less <span class="strike">Bullsh*t</span>.
+        </h1>
+
+        <p class="hero-sub">
+          Premium websites, automation &amp; lead-gen wrapped into one
+          ridiculous-looking operating system. Built exclusively for the trades.
+        </p>
+
+        <div class="hero-cta-row">
+          <a href="#pricing" class="btn-primary big">
+            See Pricing — Live <span class="ping"></span>
+          </a>
+          <a href="#guarantees" class="btn-ghost big">Our 5 Guarantees →</a>
+        </div>
+
+        <div class="hero-trust">
+          <div class="avatars">
+            <div class="ava" style="background:#ffb84d"></div>
+            <div class="ava" style="background:#5fb0ff"></div>
+            <div class="ava" style="background:#ff7a7a"></div>
+            <div class="ava" style="background:#7be0a4"></div>
+          </div>
+          <div class="trust-text">
+            <div class="stars">★★★★★</div>
+            <div>Loved by <b>740+</b> contractors across the U.S.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- LIVE STAT CARDS -->
+      <div class="hero-stats">
+        <div class="stat-card s1">
+          <div class="s-label">Avg. Lead Cost</div>
+          <div class="s-value" data-count="14">$14</div>
+          <div class="s-foot">↓ down from $112 industry avg</div>
+        </div>
+        <div class="stat-card s2">
+          <div class="s-label">Speed-to-Lead</div>
+          <div class="s-value"><span data-count="59">59</span><i>s</i></div>
+          <div class="s-foot">automated, 24/7</div>
+        </div>
+        <div class="stat-card s3">
+          <div class="s-label">Tracked Revenue</div>
+          <div class="s-value">$<span data-count="11">11</span>M+</div>
+          <div class="s-foot">across active clients</div>
+        </div>
+        <div class="stat-card s4 pulse">
+          <div class="live-dot"></div>
+          <div class="s-label">Clients ranking #1</div>
+          <div class="s-value">217</div>
+          <div class="s-foot">on Google Maps right now</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-marquee">
+      <div class="marquee-track">
+        <span>FEATURED IN</span>
+        <span>· FORBES ·</span>
+        <span>· INC. 5000 ·</span>
+        <span>· ROOFING INSIGHTS ·</span>
+        <span>· CONTRACTOR TALK ·</span>
+        <span>· HOUZZ PRO ·</span>
+        <span>· TRADIE GROWTH ·</span>
+        <span>FEATURED IN</span>
+        <span>· FORBES ·</span>
+        <span>· INC. 5000 ·</span>
+        <span>· ROOFING INSIGHTS ·</span>
+        <span>· CONTRACTOR TALK ·</span>
+        <span>· HOUZZ PRO ·</span>
+        <span>· TRADIE GROWTH ·</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ TESTIMONIALS — FIRST SCROLL ░░ -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-head">
+      <div class="eyebrow"><span class="eyebrow-dot"></span> RECEIPTS, NOT PROMISES</div>
+      <h2>The contractors who quit complaining<br/>and started <span class="grad">winning</span>.</h2>
+      <p class="section-sub">Real names. Real revenue. Hover any card.</p>
+    </div>
+
+    <div class="t-grid">
+      <article class="t-card t-tall">
+        <div class="t-meta">
+          <div class="t-avatar" style="background:linear-gradient(135deg,#ffb84d,#ff7a3d)">DM</div>
+          <div>
+            <div class="t-name">Derek Madsen</div>
+            <div class="t-role">Madsen Roofing — UT</div>
+          </div>
+          <div class="t-stars">★★★★★</div>
+        </div>
+        <blockquote>
+          “We went from $0 to <b>$1.4M tracked</b> off ServiceBloc in 11 months.
+          Their pricing page made me roll my eyes. Then it made me a millionaire.”
+        </blockquote>
+        <div class="t-result"><b>+1,460%</b> revenue · <b>4.9★</b> on Google</div>
+      </article>
+
+      <article class="t-card">
+        <div class="t-meta">
+          <div class="t-avatar" style="background:linear-gradient(135deg,#5fb0ff,#3d6dff)">SL</div>
+          <div>
+            <div class="t-name">Sarah Lin</div>
+            <div class="t-role">Cool Breeze HVAC — TX</div>
+          </div>
+          <div class="t-stars">★★★★★</div>
+        </div>
+        <blockquote>“The missed-call text-back paid for the entire system in 9 days.”</blockquote>
+        <div class="t-result"><b>+38</b> booked jobs / mo</div>
+      </article>
+
+      <article class="t-card t-video">
+        <div class="vid-thumb">
+          <div class="play">▶</div>
+          <div class="vid-quote">“Best $597 I spend each month.”</div>
+        </div>
+        <div class="t-meta">
+          <div>
+            <div class="t-name">Jay Brookshire</div>
+            <div class="t-role">Brookshire Plumbing — GA</div>
+          </div>
+          <div class="t-stars">★★★★★</div>
+        </div>
+      </article>
+
+      <article class="t-card">
+        <div class="t-meta">
+          <div class="t-avatar" style="background:linear-gradient(135deg,#7be0a4,#2eaf6a)">RM</div>
+          <div>
+            <div class="t-name">Ricky Morales</div>
+            <div class="t-role">RM Tree Service — FL</div>
+          </div>
+          <div class="t-stars">★★★★★</div>
+        </div>
+        <blockquote>“Ranked #1 on Google Maps in 6 weeks. My phone won't stop.”</blockquote>
+        <div class="t-result"><b>#1</b> Maps · 312 reviews</div>
+      </article>
+
+      <article class="t-card t-tall t-dark">
+        <div class="t-meta">
+          <div class="t-avatar" style="background:linear-gradient(135deg,#c4a3ff,#7c4dff)">EC</div>
+          <div>
+            <div class="t-name">Ellie Carter</div>
+            <div class="t-role">Carter Concrete — OH</div>
+          </div>
+          <div class="t-stars">★★★★★</div>
+        </div>
+        <blockquote>
+          “I fired my last marketing agency on a Tuesday. By Friday ServiceBloc had me ranking
+          for <em>three</em> service-area keywords my old guys swore were impossible.”
+        </blockquote>
+        <div class="t-result"><b>3 keywords</b> page-1 · 5.2x ROAS</div>
+      </article>
+
+      <article class="t-card">
+        <div class="t-meta">
+          <div class="t-avatar" style="background:linear-gradient(135deg,#ff7a7a,#ff4d8b)">TG</div>
+          <div>
+            <div class="t-name">Tony Greco</div>
+            <div class="t-role">Greco Pest Control — NJ</div>
+          </div>
+          <div class="t-stars">★★★★★</div>
+        </div>
+        <blockquote>“Reviews went from 41 to 318 in one quarter. That's not normal.”</blockquote>
+        <div class="t-result"><b>+277</b> 5★ reviews · 1 quarter</div>
+      </article>
+    </div>
+
+    <!-- LOGO STRIP -->
+    <div class="logo-strip">
+      <div class="logo-strip-inner">
+        <span>MADSEN ROOFING</span>
+        <span>· COOL BREEZE HVAC</span>
+        <span>· BROOKSHIRE PLUMBING</span>
+        <span>· RM TREE SERVICE</span>
+        <span>· CARTER CONCRETE</span>
+        <span>· GRECO PEST</span>
+        <span>· STONEPATH LANDSCAPES</span>
+        <span>· APEX FENCING</span>
+        <span>· VOLT ELECTRIC</span>
+        <span>· BLUEWAVE POOLS</span>
+        <span>· METRO MOVERS</span>
+        <span>· KLEEN HOME</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ INTERACTIVE GUARANTEES ░░ -->
+  <section class="guarantees" id="guarantees">
+    <div class="section-head center">
+      <div class="eyebrow"><span class="eyebrow-dot"></span> WE PUT IT IN WRITING</div>
+      <h2>The <span class="grad">5 Bloc Guarantees</span></h2>
+      <p class="section-sub">Click any guarantee. We're so confident, we wrote them on the wall.</p>
+    </div>
+
+    <div class="g-stage">
+      <div class="g-tabs" id="g-tabs">
+        <button class="g-tab active" data-g="1">
+          <span class="g-num">01</span>
+          <span class="g-tab-title">Leads in 30 Days</span>
+        </button>
+        <button class="g-tab" data-g="2">
+          <span class="g-num">02</span>
+          <span class="g-tab-title">5★ Reviews — or Free</span>
+        </button>
+        <button class="g-tab" data-g="3">
+          <span class="g-num">03</span>
+          <span class="g-tab-title">Page-1 Local SEO</span>
+        </button>
+        <button class="g-tab" data-g="4">
+          <span class="g-num">04</span>
+          <span class="g-tab-title">7-Day Website</span>
+        </button>
+        <button class="g-tab" data-g="5">
+          <span class="g-num">05</span>
+          <span class="g-tab-title">No Contracts. Ever.</span>
+        </button>
+      </div>
+
+      <div class="g-panels">
+
+        <div class="g-panel active" data-g="1">
+          <div class="g-left">
+            <div class="g-stamp">
+              <div class="g-stamp-ring"></div>
+              <span>BLOC<br/>GUARANTEE<br/>№ 01</span>
+            </div>
+            <h3>Real qualified leads in 30 days — or your next month is on us.</h3>
+            <p>Sign up. Launch your system. If you don't see qualified leads
+              hitting your inbox in the first 30 days, the next month is free.
+              We don't gamble — we just know what we're doing.</p>
+            <div class="g-meta">
+              <div><b>97%</b><span>hit it in week 2</span></div>
+              <div><b>$0</b><span>risk to you</span></div>
+              <div><b>30d</b><span>tracked, transparently</span></div>
+            </div>
+          </div>
+          <div class="g-right">
+            <div class="g-visual v1">
+              <div class="lead-pop"><span>🔔</span> New lead — Atlanta, GA</div>
+              <div class="lead-pop d2"><span>🔔</span> New lead — Tampa, FL</div>
+              <div class="lead-pop d3"><span>🔔</span> New lead — Phoenix, AZ</div>
+              <div class="lead-pop d4"><span>🔔</span> New lead — Boise, ID</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="g-panel" data-g="2">
+          <div class="g-left">
+            <div class="g-stamp">
+              <div class="g-stamp-ring"></div>
+              <span>BLOC<br/>GUARANTEE<br/>№ 02</span>
+            </div>
+            <h3>+25 new 5★ reviews in 90 days — or we work for free.</h3>
+            <p>Our 5-Star Magic Funnel screens out grumps and politely
+              nags happy customers until they leave a glowing review.
+              Miss the number? We work no-charge until you hit it.</p>
+            <div class="g-meta">
+              <div><b>+277</b><span>biggest 90-day jump</span></div>
+              <div><b>4.93</b><span>avg client rating</span></div>
+              <div><b>0</b><span>fake reviews ever</span></div>
+            </div>
+          </div>
+          <div class="g-right">
+            <div class="g-visual v2">
+              <div class="phone-shell">
+                <div class="phone-screen">
+                  <div class="phone-stars">★★★★★</div>
+                  <div class="phone-line">"Awesome team!"</div>
+                  <div class="phone-line">"Showed up on time."</div>
+                  <div class="phone-line">"Highly recommend."</div>
+                  <div class="phone-cta">Leave us a review</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="g-panel" data-g="3">
+          <div class="g-left">
+            <div class="g-stamp">
+              <div class="g-stamp-ring"></div>
+              <span>BLOC<br/>GUARANTEE<br/>№ 03</span>
+            </div>
+            <h3>Page-1 local rankings in 90 days — or we refund the SEO fee.</h3>
+            <p>You'll rank for at least 3 of your money keywords on
+              Google Maps in your service area within 90 days.
+              Or we refund every dollar of SEO you've paid us.</p>
+            <div class="g-meta">
+              <div><b>217</b><span>active #1 rankings</span></div>
+              <div><b>3+</b><span>guaranteed keywords</span></div>
+              <div><b>90d</b><span>or full refund</span></div>
+            </div>
+          </div>
+          <div class="g-right">
+            <div class="g-visual v3">
+              <div class="serp-card">
+                <div class="serp-pin">📍</div>
+                <div class="serp-name">Your Business — #1</div>
+                <div class="serp-stars">★★★★★ <span>318</span></div>
+                <div class="serp-tag">"Open now · 3 mi"</div>
+              </div>
+              <div class="serp-card faded"><div class="serp-name">Competitor</div></div>
+              <div class="serp-card faded"><div class="serp-name">Competitor</div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="g-panel" data-g="4">
+          <div class="g-left">
+            <div class="g-stamp">
+              <div class="g-stamp-ring"></div>
+              <span>BLOC<br/>GUARANTEE<br/>№ 04</span>
+            </div>
+            <h3>Premium website — live in 7 days. Or it's free.</h3>
+            <p>You give us copy + photos on Day 1. We launch your
+              new site by Day 7. Late? You don't pay for the build.
+              We've shipped 740 sites. We've never missed.</p>
+            <div class="g-meta">
+              <div><b>740</b><span>sites shipped</span></div>
+              <div><b>0</b><span>missed deadlines</span></div>
+              <div><b>97</b><span>avg PageSpeed</span></div>
+            </div>
+          </div>
+          <div class="g-right">
+            <div class="g-visual v4">
+              <div class="ship-bar"><div class="ship-fill"></div></div>
+              <div class="ship-days">
+                <span>D1</span><span>D2</span><span>D3</span><span>D4</span>
+                <span>D5</span><span>D6</span><span class="boom">D7 🚀</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="g-panel" data-g="5">
+          <div class="g-left">
+            <div class="g-stamp">
+              <div class="g-stamp-ring"></div>
+              <span>BLOC<br/>GUARANTEE<br/>№ 05</span>
+            </div>
+            <h3>No contracts. No setup fees. Cancel any time, keep the website.</h3>
+            <p>Other agencies handcuff you to 12-month deals.
+              We let you walk any month. Don't love it? Leave.
+              You even keep the website. We sleep fine.</p>
+            <div class="g-meta">
+              <div><b>0</b><span>contracts signed</span></div>
+              <div><b>97%</b><span>retention anyway</span></div>
+              <div><b>30d</b><span>full money-back</span></div>
+            </div>
+          </div>
+          <div class="g-right">
+            <div class="g-visual v5">
+              <div class="contract-paper">
+                <div class="cstamp">VOID</div>
+                <div class="cline"></div><div class="cline"></div>
+                <div class="cline"></div><div class="cline short"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ INDUSTRIES ░░ -->
+  <section class="industries" id="industries">
+    <div class="section-head">
+      <div class="eyebrow"><span class="eyebrow-dot"></span> 16 TRADES, ZERO COMPROMISE</div>
+      <h2>Your trade. <span class="grad">Our obsession.</span></h2>
+      <p class="section-sub">Every system below is pre-tuned for your industry's lead behavior, ad CPCs, &amp; review psychology.</p>
+    </div>
+
+    <div class="ind-grid">
+      <a class="ind-card"><div class="ind-icon">🏠</div><div><b>Roofing</b><span>Storm-chasing · retail · commercial</span></div></a>
+      <a class="ind-card"><div class="ind-icon">❄️</div><div><b>HVAC &amp; Air Conditioning</b><span>Tune-ups · install · maintenance plans</span></div></a>
+      <a class="ind-card"><div class="ind-icon">🔧</div><div><b>Plumbing</b><span>Emergency · repipes · drain</span></div></a>
+      <a class="ind-card"><div class="ind-icon">🚛</div><div><b>Junk Removal</b><span>Residential haul-aways · commercial</span></div></a>
+      <a class="ind-card"><div class="ind-icon">🐜</div><div><b>Pest Control</b><span>Quarterly plans · termite · wildlife</span></div></a>
+      <a class="ind-card"><div class="ind-icon">🌿</div><div><b>Landscaping &amp; Lawn Care</b><span>Maintenance · design-build</span></div></a>
+      <a class="ind-card"><div class="ind-icon">🧱</div><div><b>Concrete &amp; Paving</b><span>Driveways · patios · stamped</span></div></a>
+      <a class="ind-card"><div class="ind-icon">🎨</div><div><b>Painting (Interior &amp; Exterior)</b><span>Residential · cabinet · commercial</span></div></a>
+      <a class="ind-card"><div class="ind-icon">⚡</div><div><b>Electrical</b><span>Service · panel upgrades · EV</span></div></a>
+      <a class="ind-card"><div class="ind-icon">🧽</div><div><b>Home Cleaning</b><span>Recurring · move-out · post-construction</span></div></a>
+      <a class="ind-card"><div class="ind-icon">💦</div><div><b>Pressure Washing</b><span>Soft wash · concrete · fleet</span></div></a>
+      <a class="ind-card"><div class="ind-icon">🌳</div><div><b>Tree Service</b><span>Removal · trim · stump grind</span></div></a>
+      <a class="ind-card"><div class="ind-icon">🏗️</div><div><b>Fencing</b><span>Wood · vinyl · iron · chain link</span></div></a>
+      <a class="ind-card"><div class="ind-icon">🚪</div><div><b>Garage Doors</b><span>Repair · install · openers</span></div></a>
+      <a class="ind-card"><div class="ind-icon">🏊</div><div><b>Pool Service</b><span>Maintenance · repair · openings</span></div></a>
+      <a class="ind-card"><div class="ind-icon">📦</div><div><b>Moving Services</b><span>Local · long-haul · packing</span></div></a>
+    </div>
+
+    <div class="ind-foot">
+      Don't see your trade? <a href="#">We probably still serve you →</a>
+    </div>
+  </section>
+
+  <!-- ░░ PRICING — POP ░░ -->
+  <section class="pricing" id="pricing">
+    <div class="pricing-bg-glow"></div>
+
+    <div class="section-head center">
+      <div class="eyebrow shine"><span class="eyebrow-dot"></span> LIVE PRICING — ZERO HIDDEN FEES</div>
+      <h2>Pick your <span class="grad">growth gear</span>.</h2>
+      <p class="section-sub">No setup fees. No contracts. Cancel any month. Built for ROI.</p>
+
+      <div class="billing-toggle" id="billingToggle">
+        <button class="bt-opt active" data-billing="monthly">Monthly</button>
+        <button class="bt-opt" data-billing="annual">Annual <span class="save">save 20%</span></button>
+      </div>
+    </div>
+
+    <div class="price-grid">
+
+      <article class="price-card">
+        <div class="price-header">
+          <div class="price-tag">STARTER</div>
+          <div class="price-num"><span class="cur">$</span><span class="amt" data-monthly="297" data-annual="237">297</span><small>/mo</small></div>
+          <div class="price-sub">Best for solo operators getting their first reps in.</div>
+        </div>
+        <ul class="price-features">
+          <li>✓ Premium 5-page website</li>
+          <li>✓ 5★ Magic Review Funnel</li>
+          <li>✓ Missed-Call Text Back</li>
+          <li>✓ All-In-One Inbox</li>
+          <li>✓ Business Phone</li>
+          <li class="dim">— Local SEO</li>
+          <li class="dim">— Google Ads management</li>
+        </ul>
+        <a href="#" class="price-cta">Start with Starter</a>
+      </article>
+
+      <article class="price-card featured">
+        <div class="price-flag">🔥 MOST POPULAR</div>
+        <div class="price-header">
+          <div class="price-tag accent">PRO</div>
+          <div class="price-num"><span class="cur">$</span><span class="amt" data-monthly="597" data-annual="477">597</span><small>/mo</small></div>
+          <div class="price-sub">The sweet spot. Where 8 of 10 contractors live.</div>
+        </div>
+        <ul class="price-features">
+          <li>✓ Everything in Starter</li>
+          <li>✓ <b>Local SEO + GBP optimization</b></li>
+          <li>✓ <b>Automated Lead Follow-Up</b></li>
+          <li>✓ <b>One-Click Marketing Campaigns</b></li>
+          <li>✓ CRM &amp; pipeline</li>
+          <li>✓ Printing services included</li>
+          <li class="dim">— Google Ads management</li>
+        </ul>
+        <a href="#" class="price-cta primary">Book Pro Demo →</a>
+        <div class="price-foot">Avg. client breaks even in <b>9 days</b>.</div>
+      </article>
+
+      <article class="price-card">
+        <div class="price-header">
+          <div class="price-tag dark">DOMINATE</div>
+          <div class="price-num"><span class="cur">$</span><span class="amt" data-monthly="1497" data-annual="1197">1,497</span><small>/mo</small></div>
+          <div class="price-sub">When you're ready to take over your service area.</div>
+        </div>
+        <ul class="price-features">
+          <li>✓ Everything in Pro</li>
+          <li>✓ <b>Google Ads management</b></li>
+          <li>✓ <b>Dedicated growth lead</b></li>
+          <li>✓ Weekly performance calls</li>
+          <li>✓ Conversion-rate optimization</li>
+          <li>✓ Heatmaps + funnel reports</li>
+          <li>✓ Priority 24/7 support</li>
+        </ul>
+        <a href="#" class="price-cta">Apply to Dominate</a>
+      </article>
+
+    </div>
+
+    <!-- COMPARE DROPDOWN -->
+    <div class="compare-wrap">
+      <button class="compare-toggle" id="compareToggle">
+        <span>Compare every feature, side-by-side</span>
+        <svg viewBox="0 0 14 8"><path d="M1 1l6 6 6-6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+      </button>
+      <div class="compare-table" id="compareTable">
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th><th>Starter</th><th class="hl">Pro</th><th>Dominate</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Premium website</td><td>✓</td><td class="hl">✓</td><td>✓</td></tr>
+            <tr><td>5★ Magic Review Funnel</td><td>✓</td><td class="hl">✓</td><td>✓</td></tr>
+            <tr><td>Missed-Call Text Back</td><td>✓</td><td class="hl">✓</td><td>✓</td></tr>
+            <tr><td>All-In-One Inbox</td><td>✓</td><td class="hl">✓</td><td>✓</td></tr>
+            <tr><td>Business Phone</td><td>✓</td><td class="hl">✓</td><td>✓</td></tr>
+            <tr><td>Local SEO + GBP</td><td>—</td><td class="hl">✓</td><td>✓</td></tr>
+            <tr><td>Auto Lead Follow-Up</td><td>—</td><td class="hl">✓</td><td>✓</td></tr>
+            <tr><td>One-Click Campaigns</td><td>—</td><td class="hl">✓</td><td>✓</td></tr>
+            <tr><td>CRM &amp; Pipeline</td><td>—</td><td class="hl">✓</td><td>✓</td></tr>
+            <tr><td>Printing Services</td><td>—</td><td class="hl">✓</td><td>✓</td></tr>
+            <tr><td>Google Ads management</td><td>—</td><td class="hl">—</td><td>✓</td></tr>
+            <tr><td>Dedicated growth lead</td><td>—</td><td class="hl">—</td><td>✓</td></tr>
+            <tr><td>Weekly strategy calls</td><td>—</td><td class="hl">—</td><td>✓</td></tr>
+            <tr><td>Priority 24/7 support</td><td>—</td><td class="hl">—</td><td>✓</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="pricing-trust">
+      <span>🔒 No contracts</span>
+      <span>· 30-day money-back</span>
+      <span>· Cancel anytime</span>
+      <span>· Keep your website</span>
+    </div>
+  </section>
+
+  <!-- ░░ FINAL CTA ░░ -->
+  <section class="final-cta">
+    <div class="fc-inner">
+      <div class="fc-glow"></div>
+      <div class="eyebrow"><span class="eyebrow-dot"></span> ENOUGH TALK</div>
+      <h2>Stop bleeding leads.<br/>Start <span class="grad">running the block</span>.</h2>
+      <p>Book a 15-minute call. We'll audit your funnel live, on screen,
+        with you watching — and tell you straight up if we can help.</p>
+      <div class="fc-cta">
+        <a href="#" class="btn-primary big">Book My 15-Min Audit →</a>
+        <div class="fc-mini">
+          <div class="avatars sm">
+            <div class="ava" style="background:#ffb84d"></div>
+            <div class="ava" style="background:#5fb0ff"></div>
+            <div class="ava" style="background:#7be0a4"></div>
+          </div>
+          <span>3 spots open this week</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer class="foot">
+    <div class="foot-grid">
+      <div>
+        <div class="logo">
+          <span class="logo-mark">▰</span>
+          <span class="logo-text">SERVICE<span class="accent">BLOC</span></span>
+        </div>
+        <p class="foot-tag">The performance marketing OS for service contractors.</p>
+        <div class="foot-rev">
+          <span>★★★★★</span> 4.9/5 · 740 contractors
+        </div>
+      </div>
+      <div>
+        <div class="foot-h">Services</div>
+        <a>Premium Website</a><a>Local SEO</a><a>Review Funnel</a><a>Missed-Call Text Back</a><a>Google Ads</a>
+      </div>
+      <div>
+        <div class="foot-h">Industries</div>
+        <a>Roofing</a><a>HVAC</a><a>Plumbing</a><a>Concrete</a><a>+ 12 more</a>
+      </div>
+      <div>
+        <div class="foot-h">Company</div>
+        <a>About</a><a>Careers</a><a>Press</a><a>Blog</a><a>Contact</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 ServiceBloc, Inc.</span>
+      <span>· Built by contractors, for contractors.</span>
+      <span>· <a>Privacy</a> · <a>Terms</a></span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
